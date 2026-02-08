@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "scan2struct"
+version = "0.1.0"
+description = "Backend for Scan2Struct OCR system"
+authors = ["Abhinav Bhatt"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+opencv-python-headless = "^4.9.0"
+pymongo = "^4.6.1"
+python-chess = "^1.999"
+numpy = "^1.26.3"
+pandas = "^2.2.0"
+openpyxl = "^3.1.2"
+reportlab = "^4.0.9"
+pydantic = {extras = ["email"], version = "^2.6.0"}
+python-multipart = "^0.0.9"
+torch = "^2.2.0"
+torchvision = "^0.17.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+httpx = "^0.26.0"
+ruff = "^0.2.1"
+black = "^24.1.1"
+mypy = "^1.8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.ruff.isort]
+known-first-party = ["app"]
